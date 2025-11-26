@@ -105,7 +105,7 @@ Designed and implemented a comprehensive two-part automation system that transfo
 - **Quarter 2:** Evaluate outcomes data, share findings with broader faculty
 
 ## Project Links
-[View Full Project Presentation](link-to-your-google-slides)
+https://docs.google.com/presentation/d/1cXw9PW5KcYfviIIvE4T6Y2lnnCURqgolcCBd846SPa8/edit?usp=drivesdk
 
 ## Why This Matters
 
